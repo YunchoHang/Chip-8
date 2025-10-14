@@ -24,5 +24,5 @@ Run the emulator with the ROM file.\
 ### Screenshots
 ![CHIP-8 render testing using IBM logo](/assets/images/c1.png)\
 ![Ping Pong](/assets/images/c2.png)\
-![GOAT Tetris](/assests/images/c3.png)
+![GOAT Tetris](/assets/images/c3.png)
 
