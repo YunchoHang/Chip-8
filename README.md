@@ -21,3 +21,8 @@ cd Chip-8
 Run the emulator with the ROM file.\
 `./chip8 roms/filename.ch8`
 
+### Screenshots
+![CHIP-8 render testing using IBM logo](/assets/images/c1.png)\
+![Ping Pong](/assets/images/c2.png)\
+![GOAT Tetris](/assest/images/c3.png)
+
