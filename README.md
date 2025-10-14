@@ -25,10 +25,11 @@ Run the emulator with the ROM file.\
 
 **Keyboard Layout**
 
-|1 2 3 4 |
-|q w e r |
-|a s d f |
-|z x c v |
+| 1 |  2  |  3 |  4 |
+|---|:---:|----|---:|
+| q |  w  |  e |  r |
+| a |  s  |  d |  f |
+| z |  x  |  c |  v |
 
 > [!NOTE]
 > These are the only keys you will need to use CHIP-8
